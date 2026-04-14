@@ -1,0 +1,54 @@
+SOLUCIÓN: Error de Proveedor OLEDB para Access
+================================================
+
+Si recibiste el error "El proveedor 'Microsoft.ACE.OLEDB.12.0' no está registrado", 
+necesitas instalar el driver OLEDB de Microsoft para Access.
+
+OPCIÓN 1: Instalar Access Database Engine (RECOMENDADO)
+========================================================
+
+1. Descarga "Microsoft Access Database Engine 2016 Redistributable" desde:
+   https://www.microsoft.com/en-us/download/details.aspx?id=54920
+
+2. Elige tu versión (32-bit o 64-bit según tu arquitectura):
+   - Para 32-bit: AccessDatabaseEngine.exe
+   - Para 64-bit: AccessDatabaseEngine_X64.exe
+
+3. Ejecuta el instalador y sigue las instrucciones
+
+4. Reinicia tu computadora
+
+5. Ejecuta la aplicación nuevamente
+
+
+OPCIÓN 2: Si tienes Microsoft Office con Access instalado
+===========================================================
+
+El driver OLEDB debería estar disponible. Si aún así no funciona:
+
+1. Ve a Panel de Control ? Programas ? Programas y características
+2. Busca Microsoft Office
+3. Haz clic en Cambiar
+4. Elige "Reparación Rápida" o "Reparación en línea"
+5. Reinicia y vuelve a intentar
+
+
+OPCIÓN 3: Alternativa sin instalación adicional (Usar SQLite)
+==============================================================
+
+Si no puedes instalar drivers, considera usar SQLite en su lugar.
+El proyecto puede modificarse para usar SQLite sin requerir instalaciones adicionales.
+
+Contacta si necesitas ayuda con esta opción.
+
+
+VERIFICACIÓN
+============
+
+Para verificar que el driver está instalado:
+
+1. Abre "Panel de Control" ? "Herramientas administrativas" ? "Orígenes de datos ODBC"
+2. Ve a la pestaña "Controladores"
+3. Busca "Microsoft Access Driver" o "Microsoft ACE OLEDB"
+4. Si está en la lista, el driver está instalado correctamente
+
