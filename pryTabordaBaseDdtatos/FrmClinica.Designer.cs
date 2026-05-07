@@ -1,6 +1,6 @@
 ﻿namespace pryTabordaBaseDdtatos
 {
-    partial class Form1
+    partial class FrmClinica
     {
         /// <summary>
         /// Variable del diseñador necesaria.

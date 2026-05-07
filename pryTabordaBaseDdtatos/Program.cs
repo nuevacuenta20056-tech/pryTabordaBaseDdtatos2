@@ -24,7 +24,7 @@ namespace pryTabordaBaseDdtatos
                 GeneradorBaseDatos.CrearBaseDatos("BaseDdatos.accdb");
             }
 
-            Application.Run(new Form1());
+            Application.Run(new FrmClinica());
         }
     }
 }
